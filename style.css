@@ -1,0 +1,114 @@
+/* Reset básico e cores estilo pastel/cafeteria */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5efe6;
+    color: #3e322b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-image: url(Gemini_Generated_Image_smt9qssmt9qssmt9.png);
+}
+
+/* Caixa principal do painel */
+.painel {
+    background-color: #ffffff6e;
+    max-width: 450px;
+    width: 100%;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    border: 1px solid #e1d7cd38;
+    
+}
+
+.topo h1 {
+    font-size: 1.6rem;
+    color: #5c4033;
+    margin-bottom: 8px;
+}
+
+.relogio-texto {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #8b5a2b;
+    background-color: #faf7f2;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+/* Estilos do Input */
+.secao-input {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.secao-input label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+#input-meta {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e1d7cd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease; /* Transição pra animação visual de foco */
+}
+
+#feedback-meta {
+    font-size: 0.85rem;
+    margin-top: 5px;
+    color: #8c7b70;
+}
+
+
+.caixa-cafe {
+    background-color: #faf7f2;
+    border: 2px dashed #e1d7cd;
+    padding: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+#emoji-cafe {
+    font-size: 2.5rem;
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.caixa-cafe h3 {
+    font-size: 0.95rem;
+    margin-top: 5px;
+    color: #5c4033;
+}
+
+#mensagem-status {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #5c4033;
+}
+
+.animacao-clique {
+    animation: darUmPulinho 0.4s ease;
+}
+
+@keyframes darUmPulinho {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}

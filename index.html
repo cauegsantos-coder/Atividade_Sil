@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Painel de Foco + Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="painel">
+        <header class="topo">
+            <h1>☕ Cantinho do Foco</h1>
+            <div id="relogio" class="relogio-texto">Carregando...</div>
+        </header>
+
+        <section class="secao-input">
+            <label for="input-meta">O que você vai focar em fazer agora?</label>
+            <input type="text" id="input-meta" placeholder="Ex: Terminar o trabalho de JS...">
+            <p id="feedback-meta">Ainda sem nenhuma meta definida.</p>
+        </section>
+
+        <section class="secao-cafe">
+            <div id="card-cafe" class="caixa-cafe">
+                <span id="emoji-cafe">☕</span>
+                <h3>Clique aqui para tomar um café</h3>
+            </div>
+            <p id="mensagem-status">Sua xícara está vazia... por enquanto!</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
